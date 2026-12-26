@@ -1,2 +1,2 @@
-API_TOKEN = '9113282255:AAGilKMKeAw1R2hmocUqLEfGlTceecCFV54'
+API_TOKEN = 'yourtokenhere'
 DATABASE = 'data.db'
